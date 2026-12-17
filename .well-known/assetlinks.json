@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.saiutakata.app",
+    "sha256_cert_fingerprints": ["0F:F3:95:34:EC:B9:5B:58:AA:15:56:B4:5B:60:10:09:08:79:01:82:A4:9F:F0:3B:6B:1B:C5:1E:49:ED:7E:E2"]
+  }
+}]
